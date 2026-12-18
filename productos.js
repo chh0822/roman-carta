@@ -293,7 +293,7 @@ const PRODUCTOS = [
     nombre: 'Papas fritas gratinadas',
     descripcion: 'Papas fritas gratinadas con queso.',
     precio: 20000,
-    foto: '',
+    foto: './img/papas-gratinadas.jpg',
     opciones: [SALSAS]
   },
   {
@@ -302,7 +302,7 @@ const PRODUCTOS = [
     nombre: 'Papas fritas cerveceras',
     descripcion: 'Papas fritas cerveceras, ideales para compartir.',
     precio: 25000,
-    foto: '',
+    foto: './img/papas-cerveceras.jpg',
     opciones: [SALSAS]
   }
 ];
