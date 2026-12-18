@@ -251,7 +251,7 @@ const PRODUCTOS = [
     nombre: 'Muzzarella',
     descripcion: 'Salsa de tomate, queso muzzarella, orégano y aceitunas.',
     precio: 40000,
-    foto: './img/familiar.jpg'
+    foto: './img/muzzarella.jpg'
   },
   {
     id: 'pizza-pepperoni',
@@ -267,7 +267,7 @@ const PRODUCTOS = [
     nombre: 'Napolitana',
     descripcion: 'Salsa de tomate, queso muzzarella, tomates en rodajas, pesto, orégano y aceitunas.',
     precio: 45000,
-    foto: ''
+    foto: './img/napolitana.jpg'
   },
   {
     id: 'pizza-fugazzeta',
