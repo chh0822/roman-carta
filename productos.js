@@ -141,7 +141,7 @@ const PRODUCTOS = [
     nombre: 'Combo Amigos',
     descripcion: '4 hamburguesas simples acompañadas de papas con cheddar.',
     precio: 60000,
-    foto: './img/clasica.jpg',
+    foto: './img/amigos.jpg',
     etiqueta: 'Para compartir'
   },
   {
@@ -150,7 +150,7 @@ const PRODUCTOS = [
     nombre: 'Combo Mbarete',
     descripcion: '1 triple tostado de lomito con papas fritas y una gaseosa de 500 ml.',
     precio: 60000,
-    foto: './img/triple-lomito.jpg',
+    foto: './img/mbarete.jpg',
     destacado: true
   },
   {
@@ -159,7 +159,7 @@ const PRODUCTOS = [
     nombre: 'Combo Familiar',
     descripcion: '2 pizzas del sabor que quieras, o combinadas a elección.',
     precio: 70000,
-    foto: './img/pepperoni.jpg',
+    foto: './img/familiar.jpg',
     destacado: true,
     opciones: [
       { titulo: 'Pizza 1', tipo: 'unico', items: PIZZAS },
@@ -231,7 +231,7 @@ const PRODUCTOS = [
     nombre: 'Carlito con carne',
     descripcion: 'Jamón, queso, mayonesa casera, lomito y huevo.',
     precio: 35000,
-    foto: './img/carlito.jpg',
+    foto: './img/carlito-carne.jpg',
     opciones: [SALSAS]
   },
   {
@@ -251,7 +251,7 @@ const PRODUCTOS = [
     nombre: 'Muzzarella',
     descripcion: 'Salsa de tomate, queso muzzarella, orégano y aceitunas.',
     precio: 40000,
-    foto: ''
+    foto: './img/familiar.jpg'
   },
   {
     id: 'pizza-pepperoni',
