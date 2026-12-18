@@ -116,7 +116,7 @@ const PRODUCTOS = [
     nombre: 'Combo Personal',
     descripcion: '1 lomito en pan largo acompañado de papas fritas.',
     precio: 35000,
-    foto: './img/lomito.jpg'
+    foto: './img/personal.jpg'
   },
   {
     id: 'combo-duo',
