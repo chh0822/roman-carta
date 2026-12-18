@@ -108,7 +108,6 @@ const PRODUCTOS = [
     descripcion: '1 hamburguesa simple con papas fritas y una gaseosa personal.',
     precio: 20000,
     foto: './img/simple.jpg',
-    etiqueta: 'Promo',
     destacado: true
   },
   {
