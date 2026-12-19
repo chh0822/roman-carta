@@ -39,8 +39,8 @@ const TIENDA = {
   instagram: 'https://www.instagram.com/romanburgers/',
   logo: './img/logo.jpg',
   portada: './img/roman.jpg',
-  direccion: 'Calle 8 de Diciembre casi Avda. Irala, Pilar',
-  mapa: 'https://www.google.com/maps/search/?api=1&query=8+de+Diciembre+y+Avda.+Irala+Pilar+Paraguay',
+  direccion: 'Terraza de D Helados, Calle 8 de Diciembre casi Avda. Irala, Pilar',
+  mapa: 'https://www.google.com/maps/search/?api=1&query=D+Helados+8+de+Diciembre+Pilar+Paraguay',
   moneda: 'Gs.',
 
   // Horario por día: 0 = domingo, 1 = lunes … 6 = sábado. null = cerrado ese día.
@@ -132,7 +132,7 @@ const PRODUCTOS = [
     nombre: 'Combo Doble Triple',
     descripcion: '2 triples tostados de verduras acompañados de papas fritas.',
     precio: 55000,
-    foto: './img/triple-verduras.jpg'
+    foto: './img/doble-triple.jpg'
   },
   {
     id: 'combo-amigos',
