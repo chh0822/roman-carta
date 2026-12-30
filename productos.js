@@ -45,7 +45,7 @@ const TIENDA = {
 
   // Horario por día: 0 = domingo, 1 = lunes … 6 = sábado. null = cerrado ese día.
   horario: {
-    0: ['19:00', '23:00'],
+    0: ['18:00', '23:00'],
     1: null,
     2: null,
     3: ['18:00', '23:00'],
